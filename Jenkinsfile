@@ -103,6 +103,16 @@ pipeline {
                 echo 'Running integration verification for develop branch'
             }
         }
+
+        stage('main Branch Verification') {
+            when {
+                branch 'main'
+            }
+ 
+            steps {
+                echo 'Running integration verification for main branch'
+            }
+        }
  
         stage('Feature Branch Verification') {
             when {
